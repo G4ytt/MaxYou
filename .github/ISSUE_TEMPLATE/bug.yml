@@ -1,0 +1,35 @@
+name: Ошибка в MaxYou
+description: Сообщить о сбое или проблеме в интерфейсе
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Заявка будет открытой. Скройте номера телефонов, имена, сообщения,
+        коды входа и токены. Для снимков экрана подойдёт деморежим.
+  - type: input
+    id: version
+    attributes:
+      label: Версия MaxYou
+      description: Профиль → О программе
+      placeholder: 0.3.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Модель устройства и версия Android
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Как воспроизвести
+      description: Укажите шаги и повторяется ли проблема в деморежиме.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло и чего вы ожидали
+    validations:
+      required: true

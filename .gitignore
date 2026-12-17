@@ -1,0 +1,38 @@
+# Local builds and tooling
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+local.properties
+*.log
+*.hprof
+
+# Local configuration and signing material
+.env
+.env.*
+keystore.properties
+key.properties
+*.jks
+*.keystore
+*.key
+*.pem
+*.pfx
+*.p12
+google-services.json
+
+# Distribution files
+*.apk
+*.aab
+*.apks
+*.zip
+*.idsig
+
+# Local-only prototype and artwork
+/app/
+/build-preview.ps1
+/G4ytt*.png
+/G4ytt*.jpg
+/MaxYou.png

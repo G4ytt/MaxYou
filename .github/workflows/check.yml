@@ -1,0 +1,49 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: client
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Install Android SDK packages
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-36" "build-tools;34.0.0" "build-tools;35.0.0"
+
+      - name: Run JVM tests and build APKs
+        run: |
+          ./gradlew --no-daemon --max-workers=2 \
+            :composeApp:desktopTest \
+            :composeApp:assembleDebug \
+            :composeApp:assembleDebugAndroidTest
+
+      - name: Verify the Android package
+        run: |
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify \
+            composeApp/build/outputs/apk/debug/composeApp-debug.apk

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="MaxYou">
+  <rect x="2" y="2" width="104" height="104" rx="30" fill="#6933da"/>
+  <path fill="#f7f1ff" transform="translate(54 54) scale(1.34) translate(-54 -55)"
+        d="M30.5 42.2C30.5 35.6 38.6 32.4 43.3 37.2L54 48.5 64.7 37.2
+           C69.4 32.4 77.5 35.6 77.5 42.2V66.9Q77.5 69.8 75.3 71.5
+           L75.8 75.2Q75.9 76.4 74.7 75.9L70.5 73.1
+           C67.3 72.8 64.8 70.2 64.8 66.9V53.6L57 61.7Q54 64.7 51 61.7
+           L43.2 53.6V66.9C43.2 75.3 30.5 75.3 30.5 66.9Z"/>
+</svg>
