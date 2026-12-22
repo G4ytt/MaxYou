@@ -1,5 +1,9 @@
 # Сборка MaxYou
 
+Для **0.4.0** используйте [инструкцию Android](../android-0.4/README.md).
+
+## Версия 0.3.0
+
 Открывайте папку `client` в Android Studio. Внутри находится проект Kotlin Multiplatform с одним модулем `composeApp`. В репозитории есть Gradle Wrapper 8.9.
 
 ## Что установить

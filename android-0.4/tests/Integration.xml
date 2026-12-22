@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.g4ytt.maxyou.ui.tests">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+    <application android:allowBackup="false" android:testOnly="true" android:label="MaxYou UI checks" />
+    <instrumentation android:name=".Integration" android:targetPackage="dev.g4ytt.maxyou"/>
+</manifest>

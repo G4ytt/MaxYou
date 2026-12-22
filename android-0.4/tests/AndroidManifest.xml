@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.g4ytt.maxyou.sandbox">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+    <application android:allowBackup="false" android:label="MaxYou test" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".ArchiveTest$Example" android:exported="false"/>
+    </application>
+    <instrumentation android:name=".ArchiveTest" android:targetPackage="dev.g4ytt.maxyou.sandbox"/>
+</manifest>
